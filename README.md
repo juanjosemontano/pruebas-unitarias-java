@@ -2,9 +2,9 @@
 
 | Dato | Completa aquí |
 |---|---|
-| Aprendiz | (tu nombre completo) |
-| Ficha | (número de ficha) |
-| Cobertura de líneas alcanzada en `CarritoCompras` | (ej. 95 %) |
+| Aprendiz | Juan Jose Montano Abonce |
+| Ficha | 3292107 |
+| Cobertura de líneas alcanzada en `CarritoCompras` | 100 % (30 de 30 líneas; 24 de 24 ramas) |
 
 ## Contenido
 - `src/main/java/co/edu/notas/` — código de producción (`CalculadoraNotas`, `CarritoCompras`)
